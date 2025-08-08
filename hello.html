@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hello World Page</title>
+  <style>
+    body {
+      background-color: #1e1e1e;
+      color: #ffffff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 50px;
+    }
+
+    h1 {
+      color: #00ffcc;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    input, button {
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 5px;
+      border: none;
+      margin: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Hello, World!</h1>
+  <input type="text" id="nameInput" placeholder="Enter your name" />
+  <br><br>
+  <button onclick="sayHello()">Click Me</button>
+  <p id="output"></p>
+
+  <script>
+    function sayHello() {
+      const name = document.getElementById("nameInput").value;
+      document.getElementById("output").innerText = `Hello, ${name}! 🎉`;
+    }
+  </script>
+
+</body>
+</html>
